@@ -3,7 +3,7 @@ cyberbullying Detection using Machine Learning is an NLP-based project that clas
 
 📌 Project Overview
 
-This project focuses on detecting and classifying cyberbullying in social media tweets using classical machine learning techniques. The goal is to identify different types of cyberbullying such as age-based, gender-based, religion-based, ethnicity-based bullying, and distinguish them from non-cyberbullying content.
+This project focuses on detecting and classifying cyberbullying in social media tweets using classical machine learning techniques. The goal is to identify different types of cyberbullying such as age-based, gender-based, religion-based, ethnicity-based bullying, and distinguish them from non-cyberbullying  content.
 
 The project follows a complete machine learning pipeline including data cleaning, exploratory data analysis, feature extraction, model training, evaluation, and comparison.
 
